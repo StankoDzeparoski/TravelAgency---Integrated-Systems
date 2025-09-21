@@ -1,0 +1,350 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\TravelAgencyIS.Web.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Domain\\TravelAgencyIS.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Domain\\TravelAgencyIS.Domain.csproj",
+        "projectName": "TravelAgencyIS.Domain",
+        "projectPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Domain\\TravelAgencyIS.Domain.csproj",
+        "packagesPath": "C:\\Users\\stank\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\stank\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.14, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Repository\\TravelAgencyIS.Repository.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Repository\\TravelAgencyIS.Repository.csproj",
+        "projectName": "TravelAgencyIS.Repository",
+        "projectPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Repository\\TravelAgencyIS.Repository.csproj",
+        "packagesPath": "C:\\Users\\stank\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Repository\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\stank\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Domain\\TravelAgencyIS.Domain.csproj": {
+                "projectPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Domain\\TravelAgencyIS.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.14, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.14, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.FileExtensions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Service\\TravelAgencyIS.Service.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Service\\TravelAgencyIS.Service.csproj",
+        "projectName": "TravelAgencyIS.Service",
+        "projectPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Service\\TravelAgencyIS.Service.csproj",
+        "packagesPath": "C:\\Users\\stank\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Service\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\stank\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Domain\\TravelAgencyIS.Domain.csproj": {
+                "projectPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Domain\\TravelAgencyIS.Domain.csproj"
+              },
+              "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Repository\\TravelAgencyIS.Repository.csproj": {
+                "projectPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Repository\\TravelAgencyIS.Repository.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\TravelAgencyIS.Web.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\TravelAgencyIS.Web.csproj",
+        "projectName": "TravelAgencyIS.Web",
+        "projectPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\TravelAgencyIS.Web.csproj",
+        "packagesPath": "C:\\Users\\stank\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\stank\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Domain\\TravelAgencyIS.Domain.csproj": {
+                "projectPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Domain\\TravelAgencyIS.Domain.csproj"
+              },
+              "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Repository\\TravelAgencyIS.Repository.csproj": {
+                "projectPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Repository\\TravelAgencyIS.Repository.csproj"
+              },
+              "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Service\\TravelAgencyIS.Service.csproj": {
+                "projectPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Service\\TravelAgencyIS.Service.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.14, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.14, )"
+            },
+            "Microsoft.AspNetCore.Identity.UI": {
+              "target": "Package",
+              "version": "[8.0.14, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.14, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "target": "Package",
+              "version": "[8.0.14, )"
+            },
+            "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
+              "target": "Package",
+              "version": "[8.0.7, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.201/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

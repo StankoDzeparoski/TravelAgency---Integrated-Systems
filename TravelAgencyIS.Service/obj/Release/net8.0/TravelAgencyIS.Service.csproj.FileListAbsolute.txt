@@ -1,0 +1,17 @@
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\bin\Release\net8.0\TravelAgencyIS.Service.deps.json
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\bin\Release\net8.0\TravelAgencyIS.Service.dll
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\bin\Release\net8.0\TravelAgencyIS.Service.pdb
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\bin\Release\net8.0\TravelAgencyIS.Domain.dll
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\bin\Release\net8.0\TravelAgencyIS.Repository.dll
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\bin\Release\net8.0\TravelAgencyIS.Domain.pdb
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\bin\Release\net8.0\TravelAgencyIS.Repository.pdb
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\obj\Release\net8.0\TravelAgencyIS.Service.csproj.AssemblyReference.cache
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\obj\Release\net8.0\TravelAgencyIS.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\obj\Release\net8.0\TravelAgencyIS.Service.AssemblyInfoInputs.cache
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\obj\Release\net8.0\TravelAgencyIS.Service.AssemblyInfo.cs
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\obj\Release\net8.0\TravelAgencyIS.Service.csproj.CoreCompileInputs.cache
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\obj\Release\net8.0\TravelAg.CBA36891.Up2Date
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\obj\Release\net8.0\TravelAgencyIS.Service.dll
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\obj\Release\net8.0\refint\TravelAgencyIS.Service.dll
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\obj\Release\net8.0\TravelAgencyIS.Service.pdb
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Service\obj\Release\net8.0\ref\TravelAgencyIS.Service.dll

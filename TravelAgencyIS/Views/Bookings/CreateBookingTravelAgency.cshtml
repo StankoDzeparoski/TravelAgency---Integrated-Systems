@@ -1,0 +1,124 @@
+﻿@model TravelAgencyIS.Domain.DTO.CreateBookingDto
+
+<h1>Create Booking</h1>
+<hr />
+
+<div class="row">
+    <!-- Booking Form -->
+    <div class="col-md-5">
+        <div class="card shadow-sm p-3 mb-4">
+            <h4 class="card-title mb-3">Booking Form</h4>
+
+            <form asp-action="CreateBookingTravelAgency">
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                <div class="mb-3">
+                    <label asp-for="BookingDate" class="form-label"></label>
+                    <input asp-for="BookingDate" type="date" class="form-control"
+                           min="@DateTime.Today.ToString("yyyy-MM-dd")"
+                           max="@Model.MaxBookingDate?.ToString("yyyy-MM-dd")" />
+                    <span asp-validation-for="BookingDate" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="NumberOfPeople" class="form-label"></label>
+                    <input asp-for="NumberOfPeople" type="number" class="form-control"
+                           min="1" max="@Model.MaxNumberOfPeople" />
+                    <span asp-validation-for="NumberOfPeople" class="text-danger"></span>
+                </div>
+
+                <input type="hidden" asp-for="TravelPackageId" />
+                <input type="hidden" asp-for="MaxNumberOfPeople" />
+                <input type="hidden" asp-for="MaxBookingDate" />
+
+                <div class="d-flex justify-content-between mt-4">
+                    <input type="submit" value="Create Booking" class="btn btn-primary" />
+                    <a asp-controller="TravelAgency" asp-action="Index" class="btn btn-secondary">Back</a>
+                </div>
+            </form>
+        </div>
+
+        <!-- Weather Card Next to Form -->
+        @if (Model.WeatherForecast != null && Model.WeatherForecast.Any())
+        {
+            <div class="card shadow-sm p-3 mb-4 bg-light">
+                <h5 class="card-title">@Model.TravelPackage.durationDays-Day Weather Forecast for @Model.TravelPackage?.destination</h5>
+                <div class="row">
+                    @foreach (var day in Model.WeatherForecast)
+                    {
+                        <div class="col-6 col-md-4 mb-3">
+                            <div class="border rounded p-2 text-center">
+                                <strong>@day.Date</strong><br />
+                                Min: @day.MinTemp<br />
+                                Max: @day.MaxTemp<br />
+                                <em>@day.Description</em>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        }
+
+    </div>
+
+    <!-- TravelPackage Info -->
+    <div class="col-md-7">
+        <div class="card shadow-sm p-3 mb-4">
+            <h4 class="card-title mb-3">Selected Travel Package</h4>
+
+            @if (!string.IsNullOrEmpty(Model.TravelPackage?.imgHref))
+            {
+                <img src="@Model.TravelPackage.imgHref" class="card-img-top mb-3" alt="@Model.TravelPackage.name"
+                     style="object-fit:cover; height:200px; width:100%;">
+            }
+
+            <dl class="row mb-3">
+                <dt class="col-sm-4">Name</dt>
+                <dd class="col-sm-8">@Model.TravelPackage?.name</dd>
+
+                <dt class="col-sm-4">Destination</dt>
+                <dd class="col-sm-8">@Model.TravelPackage?.destination</dd>
+
+                <dt class="col-sm-4">Price</dt>
+                <dd class="col-sm-8">@Model.TravelPackage?.price.ToString("C")</dd>
+
+                <dt class="col-sm-4">Duration</dt>
+                <dd class="col-sm-8">@Model.TravelPackage?.durationDays days</dd>
+
+                <dt class="col-sm-4">Start Date</dt>
+                <dd class="col-sm-8">@Model.TravelPackage?.startDate.ToString("yyyy-MM-dd")</dd>
+
+                <dt class="col-sm-4">End Date</dt>
+                <dd class="col-sm-8">@Model.TravelPackage?.endDate.ToString("yyyy-MM-dd")</dd>
+
+                <dt class="col-sm-4">Max People</dt>
+                <dd class="col-sm-8">@Model.TravelPackage?.numberOfPeople</dd>
+
+                <dt class="col-sm-4">Description</dt>
+                <dd class="col-sm-8">@Model.TravelPackage?.description</dd>
+
+                <dt class="col-sm-4">Perks</dt>
+                <dd class="col-sm-8">@Model.TravelPackage?.perks</dd>
+            </dl>
+
+            <hr />
+
+            <h5>Itineraries</h5>
+            @if (Model.TravelPackage?.itineraries != null && Model.TravelPackage.itineraries.Any())
+            {
+                <ul class="list-group">
+                    @foreach (var itinerary in Model.TravelPackage.itineraries)
+                    {
+                        <li class="list-group-item">
+                            <strong>@itinerary.date.ToString("yyyy-MM-dd"):</strong> @itinerary.dayPlan
+                        </li>
+                    }
+                </ul>
+            }
+            else
+            {
+                <p>No itineraries available.</p>
+            }
+        </div>
+    </div>
+</div>

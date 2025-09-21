@@ -1,0 +1,90 @@
+﻿@model TravelAgencyIS.Domain.DTO.CreateBookingDto
+
+<h1>Create Booking</h1>
+<hr />
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <form asp-action="Create" class="card p-4 shadow-sm">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="TravelPackageId" class="form-label"></label>
+                <select asp-for="TravelPackageId" class="form-select" asp-items="ViewBag.TravelPackageId" id="travelPackageSelect"></select>
+                <span asp-validation-for="TravelPackageId" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="BookingDate" class="form-label"></label>
+                <input asp-for="BookingDate" type="date" class="form-control" id="bookingDateInput"
+                       min="@DateTime.Today.ToString("yyyy-MM-dd")"
+                       max="@Model.MaxBookingDate?.ToString("yyyy-MM-dd")" />
+                <span asp-validation-for="BookingDate" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="NumberOfPeople" class="form-label"></label>
+                <input asp-for="NumberOfPeople" type="number" class="form-control" id="numberOfPeopleInput"
+                       min="1" max="@Model.MaxNumberOfPeople" />
+                <span asp-validation-for="NumberOfPeople" class="text-danger"></span>
+            </div>
+
+            <input type="hidden" asp-for="MaxNumberOfPeople" />
+            <input type="hidden" asp-for="MaxBookingDate" />
+
+            <div class="d-flex justify-content-between">
+                <input type="submit" value="Create" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Back</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+        var packages = @Html.Raw(System.Text.Json.JsonSerializer.Serialize((object)ViewBag.PackageData));
+
+
+        var travelPackageSelect = document.getElementById("travelPackageSelect");
+        var numberOfPeopleInput = document.getElementById("numberOfPeopleInput");
+        var bookingDateInput = document.getElementById("bookingDateInput");
+
+        // Set today's date as min date
+        var today = new Date();
+        var day = String(today.getDate()).padStart(2, '0');
+        var month = String(today.getMonth() + 1).padStart(2, '0');
+        var year = today.getFullYear();
+        var todayStr = year + '-' + month + '-' + day;
+        bookingDateInput.min = todayStr;
+
+        travelPackageSelect.addEventListener("change", function () {
+            var selectedId = travelPackageSelect.value;
+            var selectedPackage = packages.find(p => p.Id === selectedId);
+
+            if (selectedPackage) {
+                numberOfPeopleInput.max = selectedPackage.MaxNumberOfPeople;
+                if (parseInt(numberOfPeopleInput.value) > selectedPackage.MaxNumberOfPeople) {
+                    numberOfPeopleInput.value = selectedPackage.MaxNumberOfPeople;
+                }
+
+                var maxDate = new Date(selectedPackage.StartDate);
+                maxDate.setDate(maxDate.getDate() - 1);
+
+                var day = String(maxDate.getDate()).padStart(2, '0');
+                var month = String(maxDate.getMonth() + 1).padStart(2, '0');
+                var year = maxDate.getFullYear();
+                var maxDateStr = year + '-' + month + '-' + day;
+                bookingDateInput.max = maxDateStr;
+
+                var currentDate = new Date(bookingDateInput.value);
+                if (currentDate > maxDate || currentDate < today) {
+                    bookingDateInput.value = todayStr;
+                }
+            }
+        });
+    </script>
+}

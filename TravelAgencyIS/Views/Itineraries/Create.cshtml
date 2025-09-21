@@ -1,0 +1,62 @@
+﻿@model TravelAgency.Domain.DomainModels.Itinerary
+
+<h1>Create Itinerary</h1>
+
+<form asp-action="Create">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="mb-3">
+        <label asp-for="dayPlan" class="form-label"></label>
+        <input asp-for="dayPlan" class="form-control" />
+        <span asp-validation-for="dayPlan" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="travelPackageId" class="form-label"></label>
+        <select asp-for="travelPackageId" class="form-control" asp-items="ViewBag.travelPackageId"></select>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="date" class="form-label"></label>
+        <input asp-for="date" type="date" class="form-control" id="itineraryDate" />
+        <span asp-validation-for="date" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <input type="submit" value="Create" class="btn btn-primary" />
+        <a asp-action="Index" class="btn btn-secondary">Back</a>
+    </div>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+        const packages = @Html.Raw(ViewBag.PackagesJson);
+
+        const dateInput = document.getElementById('itineraryDate');
+        const packageSelect = document.getElementById('travelPackageId');
+
+        function updateDateLimits() {
+            const selectedId = packageSelect.value;
+            const selectedPackage = packages.find(p => p.Id === selectedId);
+
+            if (selectedPackage) {
+                dateInput.min = selectedPackage.StartDate;
+                dateInput.max = selectedPackage.EndDate;
+
+                // Reset date if out of range
+                if (dateInput.value < dateInput.min || dateInput.value > dateInput.max) {
+                    dateInput.value = dateInput.min;
+                }
+            }
+        }
+
+        packageSelect.addEventListener('change', updateDateLimits);
+
+        // Initialize on page load
+        updateDateLimits();
+    </script>
+}

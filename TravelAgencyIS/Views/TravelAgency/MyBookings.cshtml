@@ -1,0 +1,40 @@
+﻿@model List<TravelAgency.Domain.DomainModels.Booking>
+
+@{
+    ViewData["Title"] = "My Bookings";
+}
+
+<h2>My Bookings</h2>
+
+@if (Model == null || !Model.Any())
+{
+    <p>You have no bookings yet.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Package</th>
+                <th>Destination</th>
+                <th>Start Date</th>
+                <th>End Date</th>
+                <th>Number of People</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var booking in Model)
+            {
+                <tr>
+                    <td>@booking.travelPackage?.name</td>
+                    <td>@booking.travelPackage?.destination</td>
+                    <td>@booking.travelPackage.startDate.ToShortDateString()</td>
+                    <td>@booking.travelPackage.endDate.ToShortDateString()</td>
+                    <td>@booking.numberOfPeople</td>
+                    <td>@booking.travelPackage.price</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

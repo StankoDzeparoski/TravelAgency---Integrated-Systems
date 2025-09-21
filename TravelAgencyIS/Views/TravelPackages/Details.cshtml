@@ -1,0 +1,98 @@
+﻿@model TravelAgencyIS.Domain.DTO.TPDetailsDTO
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div class="row mb-3">
+    <div class="col-md-4">
+        @if (!string.IsNullOrEmpty(Model.TravelPackage?.imgHref))
+        {
+            <img src="@Model.TravelPackage.imgHref" class="img-fluid rounded" alt="Travel Image" />
+        }
+    </div>
+    <div class="col-md-8">
+        <dl class="row">
+            <dt class="col-sm-4">@Html.DisplayNameFor(m => m.TravelPackage.name)</dt>
+            <dd class="col-sm-8">@Html.DisplayFor(m => m.TravelPackage.name)</dd>
+
+            <dt class="col-sm-4">@Html.DisplayNameFor(m => m.TravelPackage.destination)</dt>
+            <dd class="col-sm-8">@Html.DisplayFor(m => m.TravelPackage.destination)</dd>
+
+            <dt class="col-sm-4">@Html.DisplayNameFor(m => m.TravelPackage.price)</dt>
+            <dd class="col-sm-8">@Html.DisplayFor(m => m.TravelPackage.price)</dd>
+
+            <dt class="col-sm-4">Duration</dt>
+            <dd class="col-sm-8">@Model.TravelPackage?.durationDays days</dd>
+
+            <dt class="col-sm-4">Dates</dt>
+            <dd class="col-sm-8">@Model.TravelPackage?.startDate.ToString("yyyy-MM-dd") - @Model.TravelPackage?.endDate.ToString("yyyy-MM-dd")</dd>
+
+            <dt class="col-sm-4">@Html.DisplayNameFor(m => m.TravelPackage.numberOfPeople)</dt>
+            <dd class="col-sm-8">@Html.DisplayFor(m => m.TravelPackage.numberOfPeople)</dd>
+        </dl>
+
+        <h4>Weather Forecast for @Model.TravelPackage.destination (Next 5 Days)</h4>
+        @if (Model.WeatherForecast.Any())
+        {
+            <div class="row">
+                @foreach (var day in Model.WeatherForecast)
+                {
+                    <div class="col-md-2 text-center mb-3">
+                        <div class="card p-2">
+                            <strong>@day.Date</strong>
+                            <p>Min: @day.MinTemp</p>
+                            <p>Max: @day.MaxTemp</p>
+                            <p>@day.Description</p>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <p>No weather data available.</p>
+        }
+    </div>
+</div>
+
+<hr />
+
+<h4>Itineraries</h4>
+@if (Model.TravelPackage?.itineraries?.Any() == true)
+{
+    <ul>
+        @foreach (var item in Model.TravelPackage.itineraries)
+        {
+            <li>@item?.dayPlan - @item?.date.ToString("yyyy-MM-dd")</li>
+        }
+    </ul>
+}
+else
+{
+    <p>No itineraries available.</p>
+}
+
+<hr />
+
+<h4>Bookings</h4>
+@if (Model.TravelPackage?.bookings?.Any() == true)
+{
+    <ul>
+        @foreach (var booking in Model.TravelPackage.bookings)
+        {
+            <li>@booking?.customer?.firstName - @booking?.numberOfPeople - @booking?.bookingDate.ToString("yyyy-MM-dd")</li>
+        }
+    </ul>
+}
+else
+{
+    <p>No bookings available.</p>
+}
+
+<div class="mt-3">
+    <a asp-action="Edit" asp-route-id="@Model.TravelPackage?.Id" class="btn btn-primary">Edit</a>
+    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+</div>

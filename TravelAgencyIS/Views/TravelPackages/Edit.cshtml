@@ -1,0 +1,90 @@
+﻿@model TravelAgency.Domain.DomainModels.TravelPackage
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit Travel Package</h1>
+
+<div class="row">
+    <div class="col-md-4">
+        @if (!string.IsNullOrEmpty(Model.imgHref))
+        {
+            <img src="@Model.imgHref" class="img-fluid rounded mb-3" alt="Travel Image" />
+        }
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group">
+                <label asp-for="name"></label>
+                <input asp-for="name" class="form-control" />
+                <span asp-validation-for="name" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="destination"></label>
+                <input asp-for="destination" class="form-control" />
+                <span asp-validation-for="destination" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="imgHref">Image URL</label>
+                <input asp-for="imgHref" class="form-control" placeholder="https://..." />
+                <span asp-validation-for="imgHref" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="price"></label>
+                <input asp-for="price" class="form-control" />
+                <span asp-validation-for="price" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="durationDays"></label>
+                <input asp-for="durationDays" class="form-control" />
+                <span asp-validation-for="durationDays" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="startDate"></label>
+                <input asp-for="startDate" class="form-control" type="date" />
+                <span asp-validation-for="startDate" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label>End Date</label>
+                <input class="form-control" value="@Model.endDate" disabled />
+            </div>
+
+            <div class="form-group">
+                <label asp-for="numberOfPeople"></label>
+                <input asp-for="numberOfPeople" class="form-control" />
+                <span asp-validation-for="numberOfPeople" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="description"></label>
+                <textarea asp-for="description" class="form-control"></textarea>
+                <span asp-validation-for="description" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="perks"></label>
+                <textarea asp-for="perks" class="form-control"></textarea>
+                <span asp-validation-for="perks" class="text-danger"></span>
+            </div>
+
+            <input type="hidden" asp-for="Id" />
+            <div class="form-group mt-3">
+                <input type="submit" value="Save" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

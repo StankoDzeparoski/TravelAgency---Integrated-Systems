@@ -1,0 +1,12 @@
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Domain\bin\Release\net8.0\TravelAgencyIS.Domain.deps.json
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Domain\bin\Release\net8.0\TravelAgencyIS.Domain.dll
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Domain\bin\Release\net8.0\TravelAgencyIS.Domain.pdb
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Domain\obj\Release\net8.0\TravelAgencyIS.Domain.csproj.AssemblyReference.cache
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Domain\obj\Release\net8.0\TravelAgencyIS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Domain\obj\Release\net8.0\TravelAgencyIS.Domain.AssemblyInfoInputs.cache
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Domain\obj\Release\net8.0\TravelAgencyIS.Domain.AssemblyInfo.cs
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Domain\obj\Release\net8.0\TravelAgencyIS.Domain.csproj.CoreCompileInputs.cache
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Domain\obj\Release\net8.0\TravelAgencyIS.Domain.dll
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Domain\obj\Release\net8.0\refint\TravelAgencyIS.Domain.dll
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Domain\obj\Release\net8.0\TravelAgencyIS.Domain.pdb
+C:\Users\stank\source\repos\TravelAgencyIS\TravelAgencyIS.Domain\obj\Release\net8.0\ref\TravelAgencyIS.Domain.dll

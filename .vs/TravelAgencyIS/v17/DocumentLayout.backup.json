@@ -1,0 +1,250 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CFB69E4-1749-4A5E-99A7-39F6B8D12A9A}|TravelAgencyIS\\TravelAgencyIS.Web.csproj|c:\\users\\stank\\source\\repos\\travelagencyis\\travelagencyis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1CFB69E4-1749-4A5E-99A7-39F6B8D12A9A}|TravelAgencyIS\\TravelAgencyIS.Web.csproj|solutionrelative:travelagencyis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CFB69E4-1749-4A5E-99A7-39F6B8D12A9A}|TravelAgencyIS\\TravelAgencyIS.Web.csproj|c:\\users\\stank\\source\\repos\\travelagencyis\\travelagencyis\\views\\bookings\\createbookingtravelagency.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CFB69E4-1749-4A5E-99A7-39F6B8D12A9A}|TravelAgencyIS\\TravelAgencyIS.Web.csproj|solutionrelative:travelagencyis\\views\\bookings\\createbookingtravelagency.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CFB69E4-1749-4A5E-99A7-39F6B8D12A9A}|TravelAgencyIS\\TravelAgencyIS.Web.csproj|c:\\users\\stank\\source\\repos\\travelagencyis\\travelagencyis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CFB69E4-1749-4A5E-99A7-39F6B8D12A9A}|TravelAgencyIS\\TravelAgencyIS.Web.csproj|solutionrelative:travelagencyis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CFB69E4-1749-4A5E-99A7-39F6B8D12A9A}|TravelAgencyIS\\TravelAgencyIS.Web.csproj|c:\\users\\stank\\source\\repos\\travelagencyis\\travelagencyis\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CFB69E4-1749-4A5E-99A7-39F6B8D12A9A}|TravelAgencyIS\\TravelAgencyIS.Web.csproj|solutionrelative:travelagencyis\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CFB69E4-1749-4A5E-99A7-39F6B8D12A9A}|TravelAgencyIS\\TravelAgencyIS.Web.csproj|c:\\users\\stank\\source\\repos\\travelagencyis\\travelagencyis\\views\\bookings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CFB69E4-1749-4A5E-99A7-39F6B8D12A9A}|TravelAgencyIS\\TravelAgencyIS.Web.csproj|solutionrelative:travelagencyis\\views\\bookings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02688EE-F05C-4B57-B745-0D871DD5437C}|TravelAgencyIS.Service\\TravelAgencyIS.Service.csproj|c:\\users\\stank\\source\\repos\\travelagencyis\\travelagencyis.service\\implementation\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02688EE-F05C-4B57-B745-0D871DD5437C}|TravelAgencyIS.Service\\TravelAgencyIS.Service.csproj|solutionrelative:travelagencyis.service\\implementation\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0B4A1B-1BBA-489C-AE33-2A827EB802D3}|TravelAgencyIS.Repository\\TravelAgencyIS.Repository.csproj|c:\\users\\stank\\source\\repos\\travelagencyis\\travelagencyis.repository\\interface\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C0B4A1B-1BBA-489C-AE33-2A827EB802D3}|TravelAgencyIS.Repository\\TravelAgencyIS.Repository.csproj|solutionrelative:travelagencyis.repository\\interface\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02688EE-F05C-4B57-B745-0D871DD5437C}|TravelAgencyIS.Service\\TravelAgencyIS.Service.csproj|c:\\users\\stank\\source\\repos\\travelagencyis\\travelagencyis.service\\implementation\\datafetchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02688EE-F05C-4B57-B745-0D871DD5437C}|TravelAgencyIS.Service\\TravelAgencyIS.Service.csproj|solutionrelative:travelagencyis.service\\implementation\\datafetchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CFB69E4-1749-4A5E-99A7-39F6B8D12A9A}|TravelAgencyIS\\TravelAgencyIS.Web.csproj|c:\\users\\stank\\source\\repos\\travelagencyis\\travelagencyis\\views\\travelpackages\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CFB69E4-1749-4A5E-99A7-39F6B8D12A9A}|TravelAgencyIS\\TravelAgencyIS.Web.csproj|solutionrelative:travelagencyis\\views\\travelpackages\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CFB69E4-1749-4A5E-99A7-39F6B8D12A9A}|TravelAgencyIS\\TravelAgencyIS.Web.csproj|c:\\users\\stank\\source\\repos\\travelagencyis\\travelagencyis\\controllers\\travelpackagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CFB69E4-1749-4A5E-99A7-39F6B8D12A9A}|TravelAgencyIS\\TravelAgencyIS.Web.csproj|solutionrelative:travelagencyis\\controllers\\travelpackagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E02688EE-F05C-4B57-B745-0D871DD5437C}|TravelAgencyIS.Service\\TravelAgencyIS.Service.csproj|c:\\users\\stank\\source\\repos\\travelagencyis\\travelagencyis.service\\interface\\idatafetchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E02688EE-F05C-4B57-B745-0D871DD5437C}|TravelAgencyIS.Service\\TravelAgencyIS.Service.csproj|solutionrelative:travelagencyis.service\\interface\\idatafetchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA910CEA-9711-48F5-BEE7-531B33806499}|TravelAgencyIS.Domain\\TravelAgencyIS.Domain.csproj|c:\\users\\stank\\source\\repos\\travelagencyis\\travelagencyis.domain\\dto\\createbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA910CEA-9711-48F5-BEE7-531B33806499}|TravelAgencyIS.Domain\\TravelAgencyIS.Domain.csproj|solutionrelative:travelagencyis.domain\\dto\\createbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA910CEA-9711-48F5-BEE7-531B33806499}|TravelAgencyIS.Domain\\TravelAgencyIS.Domain.csproj|c:\\users\\stank\\source\\repos\\travelagencyis\\travelagencyis.domain\\dto\\weatherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA910CEA-9711-48F5-BEE7-531B33806499}|TravelAgencyIS.Domain\\TravelAgencyIS.Domain.csproj|solutionrelative:travelagencyis.domain\\dto\\weatherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C0B4A1B-1BBA-489C-AE33-2A827EB802D3}|TravelAgencyIS.Repository\\TravelAgencyIS.Repository.csproj|c:\\users\\stank\\source\\repos\\travelagencyis\\travelagencyis.repository\\migrations\\20250919003617_5dweatherfuckoff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C0B4A1B-1BBA-489C-AE33-2A827EB802D3}|TravelAgencyIS.Repository\\TravelAgencyIS.Repository.csproj|solutionrelative:travelagencyis.repository\\migrations\\20250919003617_5dweatherfuckoff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\appsettings.json",
+              "RelativeDocumentMoniker": "TravelAgencyIS\\appsettings.json",
+              "ToolTip": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\appsettings.json",
+              "RelativeToolTip": "TravelAgencyIS\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-21T17:45:16.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\Program.cs",
+              "RelativeDocumentMoniker": "TravelAgencyIS\\Program.cs",
+              "ToolTip": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\Program.cs",
+              "RelativeToolTip": "TravelAgencyIS\\Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T14:10:41.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateBookingTravelAgency.cshtml",
+              "DocumentMoniker": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\Views\\Bookings\\CreateBookingTravelAgency.cshtml",
+              "RelativeDocumentMoniker": "TravelAgencyIS\\Views\\Bookings\\CreateBookingTravelAgency.cshtml",
+              "ToolTip": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\Views\\Bookings\\CreateBookingTravelAgency.cshtml",
+              "RelativeToolTip": "TravelAgencyIS\\Views\\Bookings\\CreateBookingTravelAgency.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T15:04:28.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\Views\\Bookings\\Create.cshtml",
+              "RelativeDocumentMoniker": "TravelAgencyIS\\Views\\Bookings\\Create.cshtml",
+              "ToolTip": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\Views\\Bookings\\Create.cshtml",
+              "RelativeToolTip": "TravelAgencyIS\\Views\\Bookings\\Create.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T14:50:56.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Service\\Implementation\\CustomerService.cs",
+              "RelativeDocumentMoniker": "TravelAgencyIS.Service\\Implementation\\CustomerService.cs",
+              "ToolTip": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Service\\Implementation\\CustomerService.cs",
+              "RelativeToolTip": "TravelAgencyIS.Service\\Implementation\\CustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T13:59:06.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IDataFetchService.cs",
+              "DocumentMoniker": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Service\\Interface\\IDataFetchService.cs",
+              "RelativeDocumentMoniker": "TravelAgencyIS.Service\\Interface\\IDataFetchService.cs",
+              "ToolTip": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Service\\Interface\\IDataFetchService.cs",
+              "RelativeToolTip": "TravelAgencyIS.Service\\Interface\\IDataFetchService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T13:31:33.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "TravelAgencyIS\\Controllers\\BookingsController.cs",
+              "ToolTip": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "TravelAgencyIS\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowEQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T13:26:59.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateBookingDTO.cs",
+              "DocumentMoniker": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Domain\\DTO\\CreateBookingDTO.cs",
+              "RelativeDocumentMoniker": "TravelAgencyIS.Domain\\DTO\\CreateBookingDTO.cs",
+              "ToolTip": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Domain\\DTO\\CreateBookingDTO.cs",
+              "RelativeToolTip": "TravelAgencyIS.Domain\\DTO\\CreateBookingDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T13:26:10.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WeatherDTO.cs",
+              "DocumentMoniker": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Domain\\DTO\\WeatherDTO.cs",
+              "RelativeDocumentMoniker": "TravelAgencyIS.Domain\\DTO\\WeatherDTO.cs",
+              "ToolTip": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Domain\\DTO\\WeatherDTO.cs",
+              "RelativeToolTip": "TravelAgencyIS.Domain\\DTO\\WeatherDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T13:25:53.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataFetchService.cs",
+              "DocumentMoniker": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Service\\Implementation\\DataFetchService.cs",
+              "RelativeDocumentMoniker": "TravelAgencyIS.Service\\Implementation\\DataFetchService.cs",
+              "ToolTip": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Service\\Implementation\\DataFetchService.cs",
+              "RelativeToolTip": "TravelAgencyIS.Service\\Implementation\\DataFetchService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T00:37:54.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Repository\\Interface\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "TravelAgencyIS.Repository\\Interface\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Repository\\Interface\\ICustomerRepository.cs",
+              "RelativeToolTip": "TravelAgencyIS.Repository\\Interface\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T13:59:24.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TravelPackagesController.cs",
+              "DocumentMoniker": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\Controllers\\TravelPackagesController.cs",
+              "RelativeDocumentMoniker": "TravelAgencyIS\\Controllers\\TravelPackagesController.cs",
+              "ToolTip": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\Controllers\\TravelPackagesController.cs",
+              "RelativeToolTip": "TravelAgencyIS\\Controllers\\TravelPackagesController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA6wCMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T00:30:11.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\Views\\TravelPackages\\Details.cshtml",
+              "RelativeDocumentMoniker": "TravelAgencyIS\\Views\\TravelPackages\\Details.cshtml",
+              "ToolTip": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS\\Views\\TravelPackages\\Details.cshtml",
+              "RelativeToolTip": "TravelAgencyIS\\Views\\TravelPackages\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T00:34:25.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20250919003617_5DWeatherFuckOFF.cs",
+              "DocumentMoniker": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Repository\\Migrations\\20250919003617_5DWeatherFuckOFF.cs",
+              "RelativeDocumentMoniker": "TravelAgencyIS.Repository\\Migrations\\20250919003617_5DWeatherFuckOFF.cs",
+              "ToolTip": "C:\\Users\\stank\\source\\repos\\TravelAgencyIS\\TravelAgencyIS.Repository\\Migrations\\20250919003617_5DWeatherFuckOFF.cs",
+              "RelativeToolTip": "TravelAgencyIS.Repository\\Migrations\\20250919003617_5DWeatherFuckOFF.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T00:36:17.712Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
